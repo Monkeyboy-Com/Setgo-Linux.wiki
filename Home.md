@@ -7,24 +7,23 @@ Setgo is a “shell script” written for UNIX, Linux, and other similar operati
 The current implementation is oriented around the Bash (Borne Again SHell) although porting the script to other shells such as sh or ksh is a simple matter.
 
 # How setgo Works
-
 At login time the shell executes one or more scripts to setup the runtime environment. The setgo utility uses “alias” to associated the desired name with a command sequence that changes the current directory. Because these aliases are “sourced” before the command line prompt is presented to the user (i.e. the $ or # prompt) the aliases become part of the current environment. This is similar to the way a user’s PATH string is set.
 
 Because no UNIX or Linux command begins with a dash “-” each setgo command uses that character as a prefix to make the “go” command unique.
-# Disclaimer
 
+# Disclaimer
 The setgo utility is provided for free and “as is” with no guarantee or warranty expressed or implied. If you break it you own both parts.
 
 Port it, extend it, pass it around.
-# Download
 
+# Download
 The setgo utility is a plain-text shell script.
 
 Download: [setgo, version 3.1, shell script](https://github.com/Corionis/Setgo-Linux/blob/master/setgo).
 
 Download: [setgo, version 3.1, zip archive](https://github.com/Corionis/Setgo-Linux/blob/master/setgo.zip).
-# Installation
 
+# Installation
 If you downloaded the shell script simply copy it to a location on your PATH. If you downloaded the zip archive unpack the script to a location on your PATH. Personally I place it in /usr/local/bin/.
 
 The setgo file needs execute permissions. Run this:
@@ -40,8 +39,8 @@ Example:
     fi
 
 The ~/.go file is automatically created if it does not exist in your home directory.
-## Examples
 
+## Examples
     setgo .          -- Create new "go" command for current directory.
     setgo work       -- Create new "go" command named -work.
     setgo -f         -- find all "go" commands with the current directory.
@@ -78,7 +77,6 @@ the aliases will be included in your environment.
 The ~/.go file should also contain the [Additional Commands](#additional-commands).
 
 ## Command Line
-
     setgo [-d][-e][-f] name
 
     Options:
