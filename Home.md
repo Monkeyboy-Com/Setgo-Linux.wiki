@@ -2,7 +2,7 @@
 
 “setgo” creates and maintains any number of “go” commands for each user on a supported operating system. This allows each user to have “go” commands that meet their individual needs.
 
-Setgo is a “shell script” written for UNIX, Linux, and other similar operating systems. The original version of setgo was written in 1991 and the script has been ported to a wide variety of UNIX-based operating systems including Solaris, HP-UX, IBM AIX, Redhat, Fedora, Ubuntu, and CentOS.
+Setgo is a “shell script” written for UNIX, Linux, and other similar operating systems. The original version of setgo was written in 1991 and the script has been ported to a wide variety of UNIX-based operating systems including Solaris, HP-UX, IBM AIX, Redhat, Fedora, Ubuntu, CentOS, and Debian.
 
 The current implementation is oriented around the Bash (Borne Again SHell) although porting the script to other shells such as sh or ksh is a simple matter.
 
@@ -21,12 +21,12 @@ Port it, extend it, pass it around.
 
 The setgo utility is a plain-text shell script.
 
-Download: setgo, version 3.1, shell script.
+Download: [setgo, version 3.1, shell script](https://github.com/Corionis/Setgo-Linux/blob/master/setgo).
 
-Download: setgo, version 3.1, zip archive.
+Download: [setgo, version 3.1, zip archive](https://github.com/Corionis/Setgo-Linux/blob/master/setgo.zip).
 # Installation
 
-If you downloaded the shell script simply copy it to a location on your PATH. If you downloaded the zip archive unpack the script to a location on your PATH.
+If you downloaded the shell script simply copy it to a location on your PATH. If you downloaded the zip archive unpack the script to a location on your PATH. Personally I place it in /usr/local/bin/.
 
 The setgo file needs execute permissions. Run this:
 
@@ -53,11 +53,10 @@ The ~/.go file is automatically created if it does not exist in your home direct
     -.               -- refresh "go" commands after adding a new one.
     rego             -- refresh "go" commands after adding a new one.
 
-## Usage
-
+# Usage
 setgo - Quick directory change helper
 
-Simple script to maintain a file of "Go" commands...aliases used to
+Simple script to maintain a file of "Go" commands ... aliases used to
 quickly change directories with a simple name.  For example, if you
 are currently in /etc/init.d and run the command:
 
@@ -79,7 +78,7 @@ the aliases will be included in your environment.
 
 The ~/.go file should also contain the [Additional Commands](#additional-commands).
 
-# Command Line
+## Command Line
 
     setgo [-d][-e][-f] name
 
@@ -104,5 +103,5 @@ These commands are automagically added:
     delgo name        delete entry "name".
                       This command also does an unalias of the entry.
 
-## Files
+# Files
     ~/.go               The 'go' command file.`
