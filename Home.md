@@ -19,9 +19,9 @@ Port it, extend it, pass it around.
 # Download
 The setgo utility is a plain-text shell script.
 
-Download: [setgo, version 3.1, shell script](https://github.com/Corionis/Setgo-Linux/blob/master/setgo).
+Download: [setgo, version 3.1, shell script](https://github.com/Corionis/Setgo-Linux/blob/master/setgo?raw=true).
 
-Download: [setgo, version 3.1, zip archive](https://github.com/Corionis/Setgo-Linux/blob/master/setgo.zip).
+Download: [setgo, version 3.1, zip archive](https://github.com/Corionis/Setgo-Linux/blob/master/setgo.zip?raw=true).
 
 # Installation
 If you downloaded the shell script simply copy it to a location on your PATH. If you downloaded the zip archive unpack the script to a location on your PATH. Personally I place it in /usr/local/bin/.
@@ -81,7 +81,7 @@ The ~/.go file should also contain the [Additional Commands](#additional-command
 
     Options:
     -d     delete name from ~/.go file.
-           Does not unalias Go command, see [Additional Commands](#additional-commands).
+           Does not unalias Go command.
     -e     edit the ~/.go file. EDITOR is coded in this script.
     -f     find all go entries containing name. If name is not specified
            then use the current directory name.
