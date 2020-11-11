@@ -6,4 +6,7 @@ Corionis has several projects.
 * [Corionis Setgo-Windows](https://github.com/Corionis/Setgo-Windows/wiki/), a Windows command-line utility to quickly change the current directory using short easy-to-remember names.
 * [Corionis Stomp](https://github.com/Corionis/Stomp/wiki/), a command-line utility to truncate file content. Handy when monitoring log files.
 
-All projects are distributed under the MIT License.
+Contributions to other projects:
+
+* [GrokSoft ELS](https://github.com/GrokSoft/ELS), Entertainment Library Synchronizer media library back-up tool.
+* [GrokSoft ELS Plex Generator](https://github.com/GrokSoft/ELS-Plex-Generator), Generate ELS publisher JSON file from a Plex Media Server.
