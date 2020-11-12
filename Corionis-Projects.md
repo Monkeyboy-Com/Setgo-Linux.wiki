@@ -8,5 +8,5 @@ Corionis has several projects.
 
 Contributions to other projects:
 
-* [GrokSoft ELS](https://github.com/GrokSoft/ELS), Entertainment Library Synchronizer media library back-up tool.
-* [GrokSoft ELS Plex Generator](https://github.com/GrokSoft/ELS-Plex-Generator), Generate ELS publisher JSON file from a Plex Media Server.
+* [GrokSoft ELS](https://github.com/GrokSoft/ELS/wiki/), Entertainment Library Synchronizer media library back-up tool.
+* [GrokSoft ELS Plex Generator](https://github.com/GrokSoft/ELS-Plex-Generator/wiki/), Generate ELS publisher JSON file from a Plex Media Server.
