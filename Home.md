@@ -1,8 +1,8 @@
-Corionis “setgo” is a command-line utility that allows the user to change the current directory using a short easy-to-remember name. Each “go” command is prefixed with a dash “-” so all “go” commands are unique and do not conflict with existing commands.
+Monkeyboy-Com “setgo” is a command-line utility that allows the user to change the current directory using a short easy-to-remember name. Each “go” command is prefixed with a dash “-” so all “go” commands are unique and do not conflict with existing commands.
 
 “setgo” creates and maintains any number of “go” commands for each user on a supported operating system. This allows each user to have “go” commands that meet their individual needs.
 
-Setgo is a “shell script” written for UNIX, Linux, and other similar operating systems. The original version of setgo was written in 1991 and the script has been ported to a wide variety of UNIX-based operating systems including Solaris, HP-UX, IBM AIX, Redhat, Fedora, Ubuntu, CentOS, and Debian. There is also a Windows version, see [Setgo-Windows](https://github.com/Corionis/Setgo-Windows).
+Setgo is a “shell script” written for UNIX, Linux, and other similar operating systems. The original version of setgo was written in 1991 and the script has been ported to a wide variety of UNIX-based operating systems including Solaris, HP-UX, IBM AIX, Redhat, Fedora, Ubuntu, CentOS, and Debian. There is also a Windows version, see [Setgo-Windows](https://github.com/Monkeyboy-Com/Setgo-Windows).
 
 The current implementation is oriented around the Bash (Borne Again SHell) although porting the script to other shells such as sh or ksh is a simple matter.
 
@@ -19,9 +19,9 @@ Port it, extend it, pass it around.
 # Download
 The setgo utility is a plain-text shell script.
 
-Download: [setgo, version 3.1, shell script](https://github.com/Corionis/Setgo-Linux/blob/master/setgo?raw=true).
+Download: [setgo, version 3.1, shell script](https://github.com/Monkeyboy-Com/Setgo-Linux/blob/master/setgo?raw=true).
 
-Download: [setgo, version 3.1, zip archive](https://github.com/Corionis/Setgo-Linux/blob/master/setgo.zip?raw=true).
+Download: [setgo, version 3.1, zip archive](https://github.com/Monkeyboy-Com/Setgo-Linux/blob/master/setgo.zip?raw=true).
 
 # Installation
 If you downloaded the shell script simply copy it to a location on your PATH. If you downloaded the zip archive unpack the script to a location on your PATH. Personally I place it in /usr/local/bin/.
